@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "transparent_ui",
+  "version": "${version}",
+  "name": "Transparent UI",
+  "description": "Прозрачный интерфейс с сохранением рамок. Отдельные переключатели для главного меню, паузы, инвентаря и остальных экранов.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.transparentui.TransparentUi"],
+    "modmenu": ["com.transparentui.ModMenuIntegration"]
+  },
+  "mixins": ["transparent_ui.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  }
+}

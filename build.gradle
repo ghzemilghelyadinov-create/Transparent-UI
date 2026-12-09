@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version "${project.loom_version}"
+   github.com/ghzemilghelyadinov-create/Transparent-UI/edit/main/build.gradle 
     id 'maven-publish'
 }
 
